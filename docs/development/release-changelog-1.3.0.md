@@ -3,9 +3,7 @@
 TrueUUID 1.3.0 is a security update for every Forge, Fabric, and NeoForge
 build. It also delivers the exact-patch coverage prepared for 1.2.1, which was
 never published. This release contains 52 exact mod builds for Minecraft 1.20.1
-through 1.21.11 and new server plugins for Spigot 1.20.1 and Paper 1.20.1. The
-login flow of every mod build passed the installed-JAR login matrix: premium
-login, offline fallback, confirmed migration, and known-name denial.
+through 1.21.11 and new server plugins for Spigot 1.20.1 and Paper 1.20.1.
 
 ### Security fixes
 
@@ -50,8 +48,7 @@ login, offline fallback, confirmed migration, and known-name denial.
 TrueUUID 1.3.0 是面向所有 Forge、Fabric 与 NeoForge 构建的安全更新，同时
 包含原本为 1.2.1 准备、但从未发布的精确补丁版本覆盖。本次发布共 52 个精确
 Mod 构建，覆盖 Minecraft 1.20.1 至 1.21.11，并新增 Spigot 1.20.1 与 Paper 1.20.1
-服务端插件。每个 Mod 构建的登录流程都通过了生产 JAR 真实登录验收：正版登录、
-离线兜底、确认迁移和已验证名称拒绝。
+服务端插件。
 
 ### 安全修复
 

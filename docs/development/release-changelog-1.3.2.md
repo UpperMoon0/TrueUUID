@@ -12,9 +12,6 @@ for names already linked to verified premium UUIDs.
   offline login cannot replace an existing verified premium identity.
 - Both the Forge 1.20.1-specific English locale and the shared locale used by
   other loader targets receive the updated guidance.
-- Automated tests check both localization sources, while the Forge regression
-  workflow validates the new JAR independently of the immutable published 1.3.1
-  checksum and verifies reproducible packaging.
 - The 1.3.1 release manifest, published artifact, tag and SHA-256 are unchanged.
 
 ### Publication status
@@ -36,8 +33,6 @@ TrueUUID 1.3.2 是**开发候选版本，尚未发布**。本次更新改善 Min
 - 正版账户认证失败时，提示玩家在启动器中退出账户、重新登录，再尝试连接。
   同时说明离线登录不能替换已验证的正版身份。
 - 同步更新 Forge 1.20.1 专用英文语言文件及其他加载器共用的语言文件。
-- 测试覆盖两份语言资源。Forge 回归工作流独立验证新构建并检查可复现打包，
-  不再将候选 JAR 与已发布 1.3.1 的哈希错误地进行相等比较。
 - 已发布的 1.3.1 版本、标签、文件和 SHA-256 校验值保持不变。
 
 ### 发布状态
