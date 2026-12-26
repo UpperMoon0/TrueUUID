@@ -11,8 +11,8 @@ Plugin targets never enter `release/targets.json`. They have their own
 inventory, so a plugin approval can never block or widen a mod release. Test
 steps are in
 [`server-plugin-1.20.1-testing.md`](../development/server-plugin-1.20.1-testing.md)
-and recorded results in
-[`server-plugin-1.20.1-evidence.md`](../development/server-plugin-1.20.1-evidence.md).
+and testing instructions in
+[`server-plugin-1.20.1-testing.md`](../development/server-plugin-1.20.1-testing.md).
 
 ## Product modes
 

@@ -47,8 +47,8 @@ whose login seams resolve, with ProtocolLib 5.x from 5.1.0. "Local gate
 accepted" means the gate agreed for the first plugin release: vanilla premium,
 Fabric 1.20.1 premium, and Fabric 1.20.1 offline logins on the installed JAR,
 plus the seam contract and the installed-server smoke. The broader plugin gates
-remain open and are listed in
-[`server-plugin-1.20.1-evidence.md`](../development/server-plugin-1.20.1-evidence.md).
+remain open. See
+[`server-plugin-1.20.1-testing.md`](../development/server-plugin-1.20.1-testing.md).
 The approval column mirrors `ci/server-plugin-targets.json`. Verify and Full
 Self-Test run a `Spigot / 1.20.1 (JDK 17)` and a `Paper / 1.20.1 (JDK 17)` job.
 

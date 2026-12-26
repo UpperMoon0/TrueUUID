@@ -24,7 +24,6 @@ evidence and what still needs testing.
 - [Forge source and build eras](architecture/forge-roadmap.md)
 - [Fabric source and build eras](development/fabric-1.20.1-1.21.11-handoff.md)
 - [Spigot/Paper login boundary](architecture/server-plugin-bridge.md)
-- [Plugin runtime evidence](development/server-plugin-1.20.1-evidence.md)
 - [Rules for widening Minecraft version ranges](architecture/version-consolidation-roadmap.md)
 
 Changelogs describe their named versions. Old artifact hashes and dated test

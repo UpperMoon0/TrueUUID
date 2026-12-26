@@ -28,7 +28,7 @@ Those settings belong to the plugins. Loader mods use the config below.
 
 Both plugins share the CraftBukkit 1.20.1 login engine. Recorded runtime tests
 used ProtocolLib 5.4.0. Check the
-[plugin evidence](development/server-plugin-1.20.1-evidence.md) before relying
+[plugin testing guide](development/server-plugin-1.20.1-testing.md) before relying
 on a different server or ProtocolLib build.
 
 ## Mod configuration

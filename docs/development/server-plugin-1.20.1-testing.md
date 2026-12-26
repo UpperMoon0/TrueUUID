@@ -5,8 +5,7 @@ runner binds loopback by default and keeps server runtimes, worlds, and logs in
 ignored `build/server-plugins/<target>/` storage. Server JARs are built or
 downloaded on your machine and are never committed or redistributed.
 
-The recorded results are in
-[`server-plugin-1.20.1-evidence.md`](server-plugin-1.20.1-evidence.md). The
+The
 security contract is
 [`server-plugin-bridge.md`](../architecture/server-plugin-bridge.md).
 

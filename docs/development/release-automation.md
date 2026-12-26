@@ -177,8 +177,8 @@ not yet with this repository's credentials. The pre-flight probes exercise
 exactly those calls before any artifact is uploaded.
 
 Spigot 1.20.1 and Paper 1.20.1 are `supported` and approved for 1.3.0. They
-passed the local gate agreed for the first plugin release, recorded in
-[`server-plugin-1.20.1-evidence.md`](server-plugin-1.20.1-evidence.md). To
+should be checked using the steps in
+[`server-plugin-1.20.1-testing.md`](server-plugin-1.20.1-testing.md). To
 approve plugins for a later version, in one commit:
 
 1. Set `release` to `true` on each approved plugin target.
